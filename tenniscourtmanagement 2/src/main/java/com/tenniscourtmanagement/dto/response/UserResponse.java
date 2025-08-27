@@ -1,0 +1,27 @@
+package com.tenniscourtmanagement.dto.response;
+
+import com.tenniscourtmanagement.model.ERole;
+import lombok.Data;
+import java.util.Set;
+
+@Data
+public class UserResponse {
+    private Long id;
+    private String email;
+    private String firstName;
+    private String lastName;
+    private String phoneNumber;
+    private Set<ERole> roles;
+    private String profilePictureUrl;
+    private String address;
+    private String city;
+    private String state;
+    private String zipCode;
+    private String country;
+    private String skillLevel;
+    private String coachingSpecialty;
+    private String coachingCertification;
+    private Integer yearsOfExperience;
+    private String bio;
+    private boolean twoFactorEnabled;
+}

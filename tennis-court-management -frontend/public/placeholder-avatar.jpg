@@ -1,0 +1,9 @@
+import Image from "next/image"
+
+// inside JSX:
+<Image
+  src="/placeholder-avatar.jpg"
+  alt="User Avatar"
+  width={40}
+  height={40}
+/>
